@@ -1,8 +1,18 @@
 # core-blog-api: API de blog dos sites das clientes
 
-Regras do workspace (como trabalhar, equipe e mesa, publicação, ok do André, segredos): `/Users/andre/Documents/ArtificialisLab/AGENTS.md`; fora do Mac, `lab-ops/workspace-context/AGENTS.md` no GitHub. Este arquivo só acrescenta o que é deste repositório e não amplia autorização.
+Trabalhe em uma branch curta, teste e integre por PR após a verificação automática.
+
+## Ficha
+- **Destino:** vps (imagem)
+- **GitHub:** `artificialislab/core-blog-api`
+- **No ar em:** serve os três sites das clientes
+
+## Comandos
+- **Bateria de testes (obrigatória antes de integrar):** `npm test`
+- **Publicar:** manual, pela automação de publicação da imagem; integrar na `main` não publica
+- **Conferir no destino:** abrir o blog nos três sites das clientes
+
+## Regras e detalhes do projeto
 
 - Afeta os três sites das clientes: mudança aqui é decisão do André.
-- Publicar: manual, pelo Publicador (`lab-ops/scripts/deploy-api-image.sh`); integrar na `main` não publica.
 - Migração só aditiva. Migração que apaga ou altera dado: ok do André.
-- Antes da PR: `npm test`.
