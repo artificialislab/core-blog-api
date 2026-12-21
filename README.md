@@ -115,7 +115,7 @@ docker run --rm -p 3001:3001 --env-file .env blog-api:local
 
 ## Imagem pública
 
-`ghcr.io/artificialislab/blog-api:latest` (build via GitHub Actions em push pra main ou tags `v*.*.*`).
+`ghcr.io/artificialislab/blog-api:latest` é gerada por disparo manual de [docker-publish.yml](.github/workflows/docker-publish.yml). Confira a revisão escolhida antes do disparo e a imagem gerada antes de atualizar os serviços.
 
 ## Schema
 
